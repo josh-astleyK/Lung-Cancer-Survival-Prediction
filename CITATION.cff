@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Explainable deep learning-based survival prediction for non-small cell lung cancer patients undergoing radical radiotherapy"
+authors:
+  - family-names: "Astley"
+    given-names: "JR"
+  - family-names: "Reilly"
+    given-names: "JM"
+  - family-names: "Robinson"
+    given-names: "S"
+  - family-names: "Wild"
+    given-names: "JM"
+  - family-names: "Hatton"
+    given-names: "MQ"
+  - family-names: "Tahir"
+    given-names: "BA"
+preferred-citation:
+  type: article
+  title: "Explainable deep learning-based survival prediction for non-small cell lung cancer patients undergoing radical radiotherapy"
+  journal: "Radiotherapy and Oncology"
+  year: 2024
+  volume: 193
+  start: "110084"
+  doi: "10.1016/j.radonc.2024.110084"
+  authors:
+    - family-names: "Astley"
+      given-names: "JR"
+    - family-names: "Reilly"
+      given-names: "JM"
+    - family-names: "Robinson"
+      given-names: "S"
+    - family-names: "Wild"
+      given-names: "JM"
+    - family-names: "Hatton"
+      given-names: "MQ"
+    - family-names: "Tahir"
+      given-names: "BA"

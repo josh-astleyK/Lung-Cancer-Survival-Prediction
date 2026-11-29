@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.idea/
+.vscode/
+# never commit patient data or results
+*.csv
+*.xlsx
+!example_patients.csv
