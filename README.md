@@ -79,6 +79,10 @@ Settings: two hidden layers (32 and 16 nodes), LeakyReLU, batch normalisation, d
 a learning rate from a learning-rate finder, early stopping, 70:10:20 splits (the split seeds are listed in
 `train.py`).
 
+## Testing
+
+Installation, inference and training were tested on macOS (CPU) using invented or synthetic patient data.
+
 ## Intended use
 
 Research use only. This is not a medical device and must not be used for clinical decision-making. The model was
