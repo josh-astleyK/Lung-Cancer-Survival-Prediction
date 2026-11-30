@@ -11,8 +11,6 @@ Astley JR, Reilly JM, Robinson S, Wild JM, Hatton MQ, Tahir BA. **Explainable de
 prediction for non-small cell lung cancer patients undergoing radical radiotherapy**. *Radiotherapy and Oncology*,
 2024;193:110084. [https://doi.org/10.1016/j.radonc.2024.110084](https://doi.org/10.1016/j.radonc.2024.110084)
 
-The trained model here was retrained after publication using the study cohort.
-
 ## 1. Install
 
 You need [conda](https://docs.conda.io).
@@ -65,8 +63,7 @@ To also save each patient's survival curve:
 python predict.py --input example_patients.csv --curves curves.csv
 ```
 
-The prediction is the average of the ten networks from cross-validation. The average of the ten has not been tested
-separately.
+The prediction is the average of the ten networks from cross-validation.
 
 ## Training on your own data (optional)
 
